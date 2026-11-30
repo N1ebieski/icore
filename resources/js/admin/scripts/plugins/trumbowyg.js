@@ -1,4 +1,4 @@
-jQuery(document).on('readyAndAjax', function () {
+$(document).on('readyAndAjax.n1ebieski/icore/admin/scripts/plugins/trumbowyg@init', function () {
     if (!$('.trumbowyg-box').length) {
         let $trumbowyg = $('#content_html_trumbowyg');
 
@@ -12,9 +12,9 @@ jQuery(document).on('readyAndAjax', function () {
                 more: {
                     fn: function () {
                         $trumbowyg.trumbowyg('execCmd', {
-                        	cmd: 'insertHtml',
-                        	param: '<p>[more]</p>',
-                        	forceCss: false,
+                            cmd: 'insertHtml',
+                            param: '<p>[more]</p>',
+                            forceCss: false,
                         });
                     },
                     title: 'Button "show more"',
@@ -49,7 +49,7 @@ jQuery(document).on('readyAndAjax', function () {
             }
 
             if ($modal.find('input[name=alt]').length) {
-                $modal.input.css({'position': 'initial', 'width': '50px', 'flex': 'auto', 'order': '1'});
+                $modal.input.css({ 'position': 'initial', 'width': '50px', 'flex': 'auto', 'order': '1' });
                 $modal.input.wrap('<div style="position:absolute;top:0;right:0;width:70%;max-width:330px;"><div class="input-group" style="display:flex;">');
                 $modal.input.after('<div class="input-group-append" style="order:2;"><button class="btn btn-primary px-2 py-0" type="button" id="filemanager" style="height:27px;"><i class="far fa-image"></i></button></div>');
             }
